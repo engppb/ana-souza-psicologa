@@ -421,11 +421,13 @@ footer .fine{font-size:.72rem;color:color-mix(in srgb,var(--mut) 80%,transparent
 
 /* ---------- 19b. Modal ---------- */
 dialog.modal{
+  margin:auto;                 /* centraliza o dialog nativo (reset global zera margin) */
   border:1px solid var(--line);border-radius:26px;padding:0;
   background:var(--bg2);color:var(--tx);
   width:calc(100% - 32px);max-width:640px;max-height:calc(100svh - 48px);
   box-shadow:0 50px 140px -30px #000;overflow:auto;
 }
+dialog.modal[open]{display:block}
 dialog.modal::backdrop{background:rgba(4,8,7,.74);backdrop-filter:blur(6px)}
 .modal-in{padding:clamp(24px,4.5vw,44px)}
 .modal-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:6px}
